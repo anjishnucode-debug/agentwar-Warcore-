@@ -1,3 +1,6 @@
+# agentwar-Warcore-
+A modular, game-agnostic Python decision-agent framework developed for the AGENTWARS competition.
+
 # WARCORE
 
 A small, game-agnostic decision-agent toolkit for AGENTWARS preparation.
