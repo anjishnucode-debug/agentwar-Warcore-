@@ -1,0 +1,2 @@
+# Core WARCORE uses only the Python standard library.
+# Add dependencies only when the official game/SDK requires them.
